@@ -93,6 +93,7 @@ APIs whose specs an agent can read and operate today. Names link to the standard
 | [Figma REST API](https://github.com/jentic/jentic-public-apis/tree/main/apis/openapi/figma.com/figma-rest-api/1.0.0) | Read file contents, export images, and pull comments and component metadata | 93.7 | 50.2 |
 | [Linear API](https://github.com/jentic/jentic-public-apis/tree/main/apis/openapi/linear.app/main/1.0) | Create and update issues, projects, and cycles; query teams and states | 93.7 | 45.3 |
 | [Airtable Web API](https://github.com/jentic/jentic-public-apis/tree/main/apis/openapi/airtable.com/main/0.1.0) | Read and write records, fields, and tables across bases | 93.7 | 43.1 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## Cloud Infrastructure & DevOps
 
